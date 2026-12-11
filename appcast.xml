@@ -1,0 +1,38 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Brooky</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Fri, 11 Dec 2026 16:50:17 +0200</pubDate>
+            <link>https://brookyapp.github.io/</link>
+            <sparkle:version>0.1.0</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first release of Brooky: a mixer for calls on macOS. It mixes your microphone, an audio interface, apps and the whole Mac into one input, **Brooky Out**, that you choose as the microphone in Zoom, Teams, OBS or a browser. A separate mix goes to your headphones.
+
+**Install it** from https://brookyapp.github.io: download the dmg and drag Brooky into Applications, or run `curl -fsSL https://brookyapp.github.io/install.sh | bash`, or `brew install --cask brookyapp/tap/brooky`. macOS 14 or later, Apple silicon or Intel.
+
+### First start
+
+- This version is not signed with a Developer ID or notarized yet. So when it comes from the dmg, macOS stops it the first time: go to System Settings › Privacy & Security, scroll down and click Open Anyway. On macOS 14 you can instead right-click Brooky in Applications › Open. The Terminal command and Homebrew skip this step.
+- Brooky offers to install its audio device. That needs an administrator password and restarts Core Audio for a moment.
+- macOS asks for microphone access when a device is in the mix, and for System Audio Recording when an app is.
+
+### What it does
+
+- Devices, apps (macOS 14.2+) and the whole Mac as inputs, each with strips: channels, pan, level into the call and into your headphones, mute, fader and meters.
+- Starts mixing by itself when an app listens to Brooky Out.
+- A device unplugged during a call falls silent while the rest goes on, and joins again when it is back.
+- A mixer in the menu bar; light and dark; the setup is kept between launches; Open at Login.
+- Updates itself: Brooky › Check for Updates…
+
+### Known limits
+
+- The audio device runs at 48 kHz only.
+- An app that is captured is still heard on its own output as well.
+]]></description>
+            <enclosure url="https://github.com/brookyapp/homebrew-tap/releases/download/v0.1.0/Brooky-0.1.0.zip" length="3005331" type="application/octet-stream" sparkle:edSignature="cIBq2RJbQZNEZOu4eqHnH8KPztmRoYK1e7iESJWOtc2ZrVYWAbrVBJJE7H86d/BNIZK0cIb8ERoid558Ys3IAQ=="/>
+        </item>
+    </channel>
+</rss>
