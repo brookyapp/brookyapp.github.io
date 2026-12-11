@@ -1,0 +1,69 @@
+# Brooky
+
+> Brooky is a free macOS app that mixes your microphone, the channels of an audio interface, apps and the sound of your Mac into one microphone for Zoom, Teams, OBS and browser calls, with a separate mix for your headphones.
+
+- Price: free, no account
+- Platform: macOS 14.0 or later, Apple silicon and Intel
+- Current version: 0.1.0
+- Download: https://github.com/brookyapp/homebrew-tap/releases/download/v0.1.0/Brooky-0.1.0.dmg
+- Website: https://brookyapp.github.io/
+
+## How it works
+
+1. **Add your inputs.** A microphone, any channel of an audio interface, an app, or everything the Mac plays.
+2. **Set two mixes.** One goes to the call, the other to your headphones. Each input has its own level in both.
+3. **Pick Brooky Out.** Choose it as the microphone in your call app. Mixing starts by itself when the call listens.
+
+Works with Zoom, Microsoft Teams, Google Meet, OBS and any app that lets you choose a microphone.
+
+## Features
+
+- **Two mixes.** Every input has a level into the call (Brooky Out) and a level into your headphones.
+- **Apps and the whole Mac as inputs** (macOS 14.2 or later). With the whole Mac, call apps and Brooky are left out.
+- **A mixer in the menu bar** with every input's call and headphone level and mute.
+- **Channel by channel.** Take a mono channel or a stereo pair from any input of an interface. Every strip has pan or balance, a fader, mute and meters.
+- **Starts with the call.** Mixing starts by itself as soon as a call app listens to Brooky Out. No button to remember.
+- **Unplugging is fine.** A device unplugged during a call falls silent while the rest plays on, and joins again when it is back.
+- **Different devices together.** A USB interface and the built-in microphone, each on its own clock and sample rate, play in one mix.
+- **Its own audio device.** No BlackHole or other drivers, and no changes to macOS security. One administrator password, once.
+- **Remembers your setup.** Inputs and levels are kept between launches. Brooky can open at login and updates itself.
+
+## Install
+
+- Download the dmg and drag Brooky into Applications: https://github.com/brookyapp/homebrew-tap/releases/download/v0.1.0/Brooky-0.1.0.dmg
+- Terminal: `curl -fsSL https://brookyapp.github.io/install.sh | bash`
+- Homebrew: `brew install --cask brookyapp/tap/brooky`
+
+## Questions
+
+### What is Brooky?
+
+A mixer for calls on the Mac. It adds a microphone called Brooky Out to macOS and feeds it a mix of your microphone, audio-interface channels, apps and system sound, which you set with faders like on a mixing desk.
+
+### Is it free?
+
+Yes. Download it and use it. There is no account and no sign-up.
+
+### Which apps can use it?
+
+Any app that lets you choose a microphone: Zoom, Microsoft Teams, OBS, Google Meet and other calls in a browser, recording and streaming apps. Pick Brooky Out as the microphone there.
+
+### Can I send a guitar or keyboard from an audio interface in stereo?
+
+Yes. Make a stereo strip from any pair of the interface’s channels, and a mono strip for your voice from another channel or another microphone. The call gets them together, in stereo, while you hear your own balance in headphones.
+
+### Can it add the sound of one app, like a video or music player?
+
+Yes, on macOS 14.2 or later: choose the app as an input, or choose the whole Mac. macOS asks once to allow System Audio Recording. The app is still heard on its own output as well.
+
+### Do I need BlackHole, Loopback or to turn off System Integrity Protection?
+
+No. Brooky installs its own audio device. That asks for an administrator password once and restarts the Mac’s sound for a moment. Nothing else changes in macOS.
+
+### Which Macs does it run on?
+
+macOS 14 Sonoma or later, on Apple silicon and Intel. Brooky Out runs at 48 kHz.
+
+### Why does macOS stop Brooky the first time I open it?
+
+This early version is not notarized by Apple yet. Open System Settings › Privacy & Security and click Open Anyway, or install with the Terminal command or Homebrew, which skip this step.
