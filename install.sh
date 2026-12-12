@@ -14,7 +14,7 @@
 set -euo pipefail
 
 VERSION="0.1.0"
-ZIP_URL="https://github.com/brookyapp/homebrew-tap/releases/download/v0.1.0/Brooky-0.1.0.zip"
+ZIP_URL="https://github.com/brookyapp/brooky/releases/download/v0.1.0/Brooky-0.1.0.zip"
 ZIP_SHA256="d099a2e599fd5302e62afd8f802429abc1faa41ba6bc822e0d016f7f6c16e534"
 MIN_MACOS="14.0"
 BUNDLE_ID="io.github.joeyave.brooky"
