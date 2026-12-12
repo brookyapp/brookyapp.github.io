@@ -23,10 +23,10 @@ Works with Zoom, Microsoft Teams, Google Meet, OBS and any app that lets you cho
 - **Two mixes.** Every input has a level into the call (Brooky Out) and a level into your headphones.
 - **Apps and the whole Mac as inputs** (macOS 14.2 or later). With the whole Mac, call apps and Brooky are left out.
 - **A mixer in the menu bar** with every input's call and headphone level and mute.
-- **Channel by channel.** Take a mono channel or a stereo pair from any input of an interface. Every strip has pan or balance, a fader, mute and meters.
+- **Channel by channel.** Works with audio interfaces of any channel count: take any mono channel or stereo pair, not just inputs 1–2. Every strip has pan or balance, a fader, mute and meters.
 - **Starts with the call.** Mixing starts by itself as soon as a call app listens to Brooky Out. No button to remember.
 - **Unplugging is fine.** A device unplugged during a call falls silent while the rest plays on, and joins again when it is back.
-- **Different devices together.** A USB interface and the built-in microphone, each on its own clock and sample rate, play in one mix.
+- **Different devices together.** A USB interface and the built-in microphone, each on its own clock and sample rate, play in one uncompressed 48 kHz stereo mix with clean drift resampling.
 - **Its own audio device.** No BlackHole or other drivers, and no changes to macOS security. One administrator password, once.
 - **Remembers your setup.** Inputs and levels are kept between launches. Brooky can open at login and updates itself.
 
@@ -64,7 +64,7 @@ No. Brooky installs its own audio device. That asks for an administrator passwor
 
 ### Which Macs does it run on?
 
-macOS 14 Sonoma or later, on Apple silicon and Intel. Brooky Out runs at 48 kHz.
+macOS 14 Sonoma or later, on Apple silicon and Intel. Brooky Out outputs uncompressed 48 kHz stereo PCM.
 
 ### Why does macOS stop Brooky the first time I open it?
 
