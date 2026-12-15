@@ -3,36 +3,19 @@
     <channel>
         <title>Brooky</title>
         <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 11 Dec 2026 16:50:17 +0200</pubDate>
+            <title>0.1.1</title>
+            <pubDate>Tue, 15 Dec 2026 17:24:29 +0200</pubDate>
             <link>https://brookyapp.github.io/</link>
-            <sparkle:version>0.1.0</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:version>0.1.1</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The first release of Brooky: a mixer for calls on macOS. It mixes your microphone, an audio interface, apps and the whole Mac into one input, **Brooky Out**, that you choose as the microphone in Zoom, Teams, OBS or a browser. A separate mix goes to your headphones.
+            <description sparkle:format="markdown"><![CDATA[A small update for macOS 26 and later.
 
-**Install it** from https://brookyapp.github.io: download the dmg and drag Brooky into Applications, or run `curl -fsSL https://brookyapp.github.io/install.sh | bash`, or `brew install --cask brookyapp/tap/brooky`. macOS 14 or later, Apple silicon or Intel.
+### Fixed
 
-### First start
-
-- This version is not signed with a Developer ID or notarized yet. So when it comes from the dmg, macOS stops it the first time: go to System Settings › Privacy & Security, scroll down and click Open Anyway. On macOS 14 you can instead right-click Brooky in Applications › Open. The Terminal command and Homebrew skip this step.
-- Brooky offers to install its audio device. That needs an administrator password and restarts Core Audio for a moment.
-- macOS asks for microphone access when a device is in the mix, and for System Audio Recording when an app is.
-
-### What it does
-
-- Devices, apps (macOS 14.2+) and the whole Mac as inputs, each with strips: channels, pan, level into the call and into your headphones, mute, fader and meters.
-- Starts mixing by itself when an app listens to Brooky Out.
-- A device unplugged during a call falls silent while the rest goes on, and joins again when it is back.
-- A mixer in the menu bar; light and dark; the setup is kept between launches; Open at Login.
-- Updates itself: Brooky › Check for Updates…
-
-### Known limits
-
-- The audio device runs at 48 kHz only.
-- An app that is captured is still heard on its own output as well.
+- The status at the top of the window ("Mixing · 48 kHz…", "Ready · starts when an app listens") showed as a capsule inside another capsule on macOS 26 and later, where the toolbar puts its items on glass. It is one capsule of glass now, like the buttons next to it. On macOS 14 and 15 it looks as before.
 ]]></description>
-            <enclosure url="https://github.com/brookyapp/homebrew-tap/releases/download/v0.1.0/Brooky-0.1.0.zip" length="3005331" type="application/octet-stream" sparkle:edSignature="cIBq2RJbQZNEZOu4eqHnH8KPztmRoYK1e7iESJWOtc2ZrVYWAbrVBJJE7H86d/BNIZK0cIb8ERoid558Ys3IAQ=="/>
+            <enclosure url="https://github.com/brookyapp/brooky/releases/download/v0.1.1/Brooky-0.1.1.zip" length="3002986" type="application/octet-stream" sparkle:edSignature="s+JWU4/ATS6zWfXoRqPwHf8t+zlceAL2uaRBryB1ykWAZ9sLtLz8j1NMet+FPV4hbxT5gDYSATAd2y5K5/gXDA=="/>
         </item>
     </channel>
 </rss>

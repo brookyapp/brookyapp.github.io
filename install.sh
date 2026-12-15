@@ -1,5 +1,5 @@
 #!/bin/bash
-# Installs Brooky 0.1.0 into /Applications:
+# Installs Brooky 0.1.1 into /Applications:
 #
 #   curl -fsSL https://brookyapp.github.io/install.sh | bash
 #
@@ -13,9 +13,9 @@
 
 set -euo pipefail
 
-VERSION="0.1.0"
-ZIP_URL="https://github.com/brookyapp/brooky/releases/download/v0.1.0/Brooky-0.1.0.zip"
-ZIP_SHA256="d099a2e599fd5302e62afd8f802429abc1faa41ba6bc822e0d016f7f6c16e534"
+VERSION="0.1.1"
+ZIP_URL="https://github.com/brookyapp/brooky/releases/download/v0.1.1/Brooky-0.1.1.zip"
+ZIP_SHA256="2f3a2d006e6423869b7d2c41393cfac6062a24805198ff1f8d3dbaf2b7cad08a"
 MIN_MACOS="14.0"
 BUNDLE_ID="io.github.joeyave.brooky"
 APPDIR="${BROOKY_APPDIR:-/Applications}"

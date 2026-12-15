@@ -6,8 +6,8 @@
 - License: GNU GPLv3 (open source)
 - Source: https://github.com/brookyapp/brooky
 - Platform: macOS 14.0 or later, Apple silicon and Intel
-- Current version: 0.1.0
-- Download: https://github.com/brookyapp/brooky/releases/download/v0.1.0/Brooky-0.1.0.dmg
+- Current version: 0.1.1
+- Download: https://github.com/brookyapp/brooky/releases/download/v0.1.1/Brooky-0.1.1.dmg
 - Website: https://brookyapp.github.io/
 
 ## How it works
@@ -32,7 +32,7 @@ Works with Zoom, Microsoft Teams, Google Meet, OBS and any app that lets you cho
 
 ## Install
 
-- Download the dmg and drag Brooky into Applications: https://github.com/brookyapp/brooky/releases/download/v0.1.0/Brooky-0.1.0.dmg
+- Download the dmg and drag Brooky into Applications: https://github.com/brookyapp/brooky/releases/download/v0.1.1/Brooky-0.1.1.dmg
 - Terminal: `curl -fsSL https://brookyapp.github.io/install.sh | bash`
 - Homebrew: `brew install --cask brookyapp/tap/brooky`
 
